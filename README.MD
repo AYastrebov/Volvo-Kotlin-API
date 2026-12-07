@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-2.4.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4.21"/>
+  <img src="https://img.shields.io/badge/Kotlin-2.5.0-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5.0"/>
   <img src="https://img.shields.io/badge/JDK-21-orange" alt="JDK 21"/>
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License MIT"/>
   <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20JVM%20%7C%20iOS%20%7C%20macOS%20%7C%20Linux%20%7C%20Windows%20%7C%20JS%20%7C%20Wasm-lightgrey" alt="Platforms"/>
@@ -40,9 +40,9 @@ dependencies {
     implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.0")
 
     // Pick a Ktor engine for your platform:
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")    // JVM / Android
-    // implementation("io.ktor:ktor-client-darwin:3.6.0")  // iOS / macOS
-    // implementation("io.ktor:ktor-client-js:3.6.0")      // JS (Node.js)
+    implementation("io.ktor:ktor-client-okhttp:3.6.2")    // JVM / Android
+    // implementation("io.ktor:ktor-client-darwin:3.6.2")  // iOS / macOS
+    // implementation("io.ktor:ktor-client-js:3.6.2")      // JS (Node.js)
 }
 ```
 
