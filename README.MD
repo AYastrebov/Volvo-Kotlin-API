@@ -37,7 +37,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.0")
+    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.1")
 
     // Pick a Ktor engine for your platform:
     implementation("io.ktor:ktor-client-okhttp:3.6.2")    // JVM / Android
