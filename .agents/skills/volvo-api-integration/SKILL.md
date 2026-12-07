@@ -39,9 +39,11 @@ The GitHub token needs `read:packages` scope. Generate one at https://github.com
 ```kotlin
 // build.gradle.kts
 dependencies {
-    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.1")
+    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.2")
 }
 ```
+
+Multiplatform, JS, Wasm and native projects need Kotlin 2.5.0 or newer (those targets are published as a `.kar` archive). On Kotlin 2.4, use 0.7.0.
 
 ### 3. Add a Ktor HTTP engine
 

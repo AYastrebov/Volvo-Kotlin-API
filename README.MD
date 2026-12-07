@@ -37,7 +37,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.1")
+    implementation("com.github.ayastrebov.volvo:volvo-api-client:0.7.2")
 
     // Pick a Ktor engine for your platform:
     implementation("io.ktor:ktor-client-okhttp:3.6.2")    // JVM / Android
@@ -45,6 +45,8 @@ dependencies {
     // implementation("io.ktor:ktor-client-js:3.6.2")      // JS (Node.js)
 }
 ```
+
+Multiplatform, JS, Wasm and native projects need Kotlin 2.5.0 or newer: those targets are published in the Kotlin Archive (`.kar`) format. On Kotlin 2.4, use 0.7.0.
 
 You need a Ktor engine at runtime. Without one the client crashes on startup. See [Ktor engines](https://ktor.io/docs/client-engines.html) for the full list.
 
